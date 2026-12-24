@@ -10,10 +10,11 @@ const generate=process.argv.includes('--generate');
 if(!generate)for(const line of read('SHA256SUMS','utf8').trim().split(/\r?\n/)){
  const [expected,path]=line.split('  ');assert.equal(hash(path),expected,path);
 }
-const tests=['flow-brave','flow-sleep','windows-five'];
+const tests=['windows-five-current','flow-brave','flow-sleep','windows-five'];
 const names={Flow:'Softably Flow',Chrome:'Google Chrome',Brave:'Brave',Firefox:'Mozilla Firefox',Edge:'Microsoft Edge',eco:'Eco',ultra_eco:'Ultra Eco'};
 const fixture=json('data/flow-brave/raw.json').fixtureSHA256;
 for(const id of tests){
+ const current=id==='windows-five-current';
  const d=json('data/'+id+'/raw.json'),sleep=id==='flow-sleep',duel=id==='flow-brave';
  const keys=sleep?['performance','eco','ultra_eco']:duel?['Flow','Brave']:['Flow','Chrome','Edge','Brave','Firefox'];
  assert(d.end&&!d.pilot);assert.equal(d.tabs,5);assert.equal(d.rounds,duel?5:3);
@@ -41,7 +42,7 @@ for(const id of tests){
     assert.equal(pages.length,count);
     for(const p of pages){assert.equal(p.cards,'160');assert.equal(p.canvases,'16')}
     const n=pages.filter(p=>p.visibility==='visible').length;
-    if(sleep||duel&&name==='Flow')assert.equal(n,1);
+    if(sleep||(duel||current)&&name==='Flow')assert.equal(n,1);
     visible.push(n);
    }
    for(const k of ['resident','commit']){
@@ -62,10 +63,13 @@ for(const id of tests){
   const n=x=>(x/1048576).toFixed(1).replace('.',l('.',','));
   const pct=(a,b)=>l('','%')+(100*(1-a/b)).toFixed(1).replace('.',l('.',','))+l('%','');
   const label=r=>names[r.name]||l('Performance','Performans');
-  let heading=duel?l('Flow and Brave · Five live pages','Flow ve Brave · Beş canlı sayfa'):sleep?l('Automatic tab discard','Otomatik sekme boşaltma'):l('Five browsers · Earlier build','Beş tarayıcı · Önceki derleme');
+  let heading=current?l('Five browsers · Five open tabs','Beş tarayıcı · Beş açık sekme'):duel?l('Flow and Brave · Five live pages','Flow ve Brave · Beş canlı sayfa'):sleep?l('Automatic tab discard','Otomatik sekme boşaltma'):l('Five browsers · Earlier build','Beş tarayıcı · Önceki derleme');
   const out=['[English](./'+id+'.md) · [Türkçe](./'+id+'.tr.md) · ['+l('All reports','Tüm raporlar')+'](../README'+l('','.tr')+'.md)','# '+heading];
   const [a,b,c]=results;
-  if(duel){
+  if(current){
+   out.push(l('We opened the same five local test pages in each browser on one PC. All five pages responded before and after sampling. Flow kept one page visible and four in the background. No pages were discarded by Flow.', 'Aynı bilgisayarda her tarayıcıda aynı beş yerel test sayfasını açtık. Beş sayfa da ölçümlerden önce ve sonra yanıt verdi. Flow bir sayfayı görünür, dördünü arka planda tuttu. Flow hiçbir sekmeyi boşaltmadı.'));
+   out.push(l('The values below show the middle result of three runs for each browser, rounded to whole MB (1,000,000 bytes). The next table gives the same measurements in MiB (1,048,576 bytes).', 'Aşağıda her tarayıcının üç denemesindeki ortanca sonuç en yakın tam MB değerine yuvarlandı. 1 MB, 1.000.000 bayttır. İkinci tabloda aynı ölçümler MiB olarak gösteriliyor. 1 MiB, 1.048.576 bayttır.'));
+  }else if(duel){
    const lead=pct(a.resident,b.resident);
    const wins=a.values.filter((x,i)=>x<b.values[i]).length;
    out.push(l('Flow used **'+lead+' less private resident memory** than Brave by the ratio of medians. Flow used less in '+wins+' of 5 rounds. The closest round differed by just 1.6 MiB.',
@@ -84,6 +88,10 @@ for(const id of tests){
   }
   const ordered=sleep?results:[...results].sort((x,y)=>x.resident-y.resident);
   const table=(cols,rows)=>[cols,cols.map(()=> '---'),...rows].map(row=>'| '+row.join(' | ')+' |').join('\n');
+  if(current){
+   out.push(table([l('Browser','Tarayıcı'),l('Private resident memory','Özel fiziksel bellek')],ordered.map(r=>[label(r),Math.round(r.resident/1e6)+' MB'])));
+   out.push(l('A short test on one computer cannot predict memory use on all websites. The visibility counts, browser versions and startup screens varied. Small differences can change order between runs. This is a separate experiment from the earlier five-browser test and the two-browser test.', 'Tek bilgisayardaki kısa bir deney bütün sitelerdeki RAM kullanımını göstermez. Görünür sayfa sayısı, tarayıcı sürümleri ve açılış ekranları farklıydı. Küçük farklar turlar arasında sıralamayı değiştirebilir. Bu deney önceki beş tarayıcı ve iki tarayıcı testlerinden ayrıdır.'));
+  }
   out.push('## '+l('Private working set by round · MiB','Turlara göre özel çalışma kümesi · MiB'));
   out.push(table([sleep?l('Profile','Profil'):l('Browser','Tarayıcı'),l('Live','Canlı'),...a.values.map((_,i)=>l('Round ','Tur ')+(i+1)),l('Median','Medyan'),l('Private Bytes median','Private Bytes medyanı')],ordered.map(r=>[label(r),r.count,...r.values.map(n),'**'+n(r.resident)+'**',n(r.commit)])));
   out.push('## '+l('Measurement record','Ölçüm kaydı'));
