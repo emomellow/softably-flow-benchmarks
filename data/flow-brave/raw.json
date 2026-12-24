@@ -1,0 +1,4232 @@
+{
+  "duel": true,
+  "pilot": false,
+  "start": "2026-12-24T14:30:55.317Z",
+  "node": "v26.13.0",
+  "machine": {
+    "os": "Microsoft Windows 11 Pro",
+    "build": "26300",
+    "cpu": "AMD Ryzen 5 PRO 4650G with Radeon Graphics",
+    "physicalKiB": 16559424,
+    "freeKiB": 4847584
+  },
+  "tabs": 5,
+  "rounds": 5,
+  "versions": {
+    "Flow": "158.0.7+g8900448+chromium-158.0.8127.108",
+    "Brave": "159.1.101.68"
+  },
+  "hashes": {
+    "scripts/ram-sample.ps1": "c3f26aef324e755e55a6ba46d8de5fee067bc25fc452ab1970b7b533b9400c91",
+    "scripts/stop-ram-firefox.ps1": "9d0ebc6831841200c69a25a2fec27f4857865ef54bf647dd670cac0ae23c6cb7",
+    "scripts/ram-compare.mjs": "76c64caa8ea53750c518bcde78f8880bb4efdf4023e86da60174ded75fdf5dc2",
+    "src/engine.rs": "1810fd244e77c96efc14a77bf01d257097315d09d45e073584da8b4741f531cf",
+    "src/platform.rs": "3a875e6adbe154f7642619cabc80b07223293368e909e3114f6b6093ff44971e",
+    "src/settings.rs": "b988058b2997981f4fdb9e2920b002d5c638cc15cbf5fdf6e0e9591d14d93536",
+    "src/tabs.rs": "462689952e5d0e71ce892ba252582595d696f12d159d8ef9321a1c6122c2b291",
+    "ui/shell.html": "756ffa8084a24a86f0a94eb73f256e2a61e2614045d39da616876afdcc301a9b",
+    "Cargo.lock": "22bd851d13db5a1602acd9c7621bdce691e00c92550ed37b9916d3e457a3f6f1",
+    "target/release/softably_flow.dll": "cb0d1e349466952091878c3464c352d4367ab22de1e6fbf1d6451d1988e0c3e0",
+    "target/release/libcef.dll": "75d159c9ed66a0425742e417a9dbda917dc521f9a4275c51c6a9b1690cd23184"
+  },
+  "trials": [
+    {
+      "name": "Flow",
+      "round": 1,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:31:06.2043323Z",
+          "freeKiB": 4231148,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31076,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 43139072,
+              "commit": 53153792,
+              "workingSet": 135041024
+            },
+            {
+              "pid": 15556,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 31358976,
+              "commit": 144109568,
+              "workingSet": 88309760
+            },
+            {
+              "pid": 2464,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 7311360,
+              "commit": 14614528,
+              "workingSet": 36655104
+            },
+            {
+              "pid": 28268,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 3321856,
+              "commit": 8040448,
+              "workingSet": 19140608
+            },
+            {
+              "pid": 22316,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 17014784,
+              "commit": 24825856,
+              "workingSet": 64163840
+            },
+            {
+              "pid": 27376,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19558400,
+              "commit": 30961664,
+              "workingSet": 63315968
+            },
+            {
+              "pid": 22016,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19402752,
+              "commit": 29736960,
+              "workingSet": 63193088
+            },
+            {
+              "pid": 31496,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19185664,
+              "commit": 28438528,
+              "workingSet": 62218240
+            },
+            {
+              "pid": 31368,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19152896,
+              "commit": 27336704,
+              "workingSet": 62148608
+            },
+            {
+              "pid": 32408,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 21372928,
+              "commit": 30003200,
+              "workingSet": 72728576
+            },
+            {
+              "pid": 31572,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22437888,
+              "workingSet": 42962944
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:07.5971506Z",
+          "freeKiB": 4214012,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31076,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 43139072,
+              "commit": 53153792,
+              "workingSet": 135041024
+            },
+            {
+              "pid": 15556,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 30576640,
+              "commit": 143327232,
+              "workingSet": 87527424
+            },
+            {
+              "pid": 2464,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 7409664,
+              "commit": 14761984,
+              "workingSet": 36761600
+            },
+            {
+              "pid": 28268,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 3321856,
+              "commit": 8040448,
+              "workingSet": 19140608
+            },
+            {
+              "pid": 22316,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 17014784,
+              "commit": 24825856,
+              "workingSet": 64163840
+            },
+            {
+              "pid": 27376,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19566592,
+              "commit": 30969856,
+              "workingSet": 63332352
+            },
+            {
+              "pid": 22016,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19406848,
+              "commit": 29741056,
+              "workingSet": 63197184
+            },
+            {
+              "pid": 31496,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19185664,
+              "commit": 28438528,
+              "workingSet": 62218240
+            },
+            {
+              "pid": 31368,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19152896,
+              "commit": 27336704,
+              "workingSet": 62148608
+            },
+            {
+              "pid": 32408,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 21372928,
+              "commit": 30003200,
+              "workingSet": 72728576
+            },
+            {
+              "pid": 31572,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22437888,
+              "workingSet": 42962944
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:08.9476208Z",
+          "freeKiB": 4202100,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31076,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 43204608,
+              "commit": 53190656,
+              "workingSet": 135118848
+            },
+            {
+              "pid": 15556,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 30580736,
+              "commit": 143331328,
+              "workingSet": 87535616
+            },
+            {
+              "pid": 2464,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 7409664,
+              "commit": 14761984,
+              "workingSet": 36761600
+            },
+            {
+              "pid": 28268,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 3321856,
+              "commit": 8040448,
+              "workingSet": 19140608
+            },
+            {
+              "pid": 22316,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 17014784,
+              "commit": 24825856,
+              "workingSet": 64172032
+            },
+            {
+              "pid": 27376,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19570688,
+              "commit": 30973952,
+              "workingSet": 63344640
+            },
+            {
+              "pid": 22016,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19410944,
+              "commit": 29745152,
+              "workingSet": 63209472
+            },
+            {
+              "pid": 31496,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19185664,
+              "commit": 28438528,
+              "workingSet": 62226432
+            },
+            {
+              "pid": 31368,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 19152896,
+              "commit": 27336704,
+              "workingSet": 62156800
+            },
+            {
+              "pid": 32408,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 21372928,
+              "commit": 30003200,
+              "workingSet": 72728576
+            },
+            {
+              "pid": 31572,
+              "parent": 31076,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22437888,
+              "workingSet": 42962944
+            }
+          ]
+        }
+      ],
+      "pid": 31076,
+      "resident": 213614592,
+      "commit": 413085696
+    },
+    {
+      "name": "Brave",
+      "round": 1,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "visible"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "visible"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:31:20.8337593Z",
+          "freeKiB": 4226092,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 4872,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 88100864,
+              "commit": 98914304,
+              "workingSet": 202219520
+            },
+            {
+              "pid": 24944,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 1699840,
+              "commit": 2723840,
+              "workingSet": 10469376
+            },
+            {
+              "pid": 2816,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 30760960,
+              "commit": 156614656,
+              "workingSet": 88285184
+            },
+            {
+              "pid": 20616,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 7213056,
+              "commit": 13107200,
+              "workingSet": 40247296
+            },
+            {
+              "pid": 25448,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 3026944,
+              "commit": 8491008,
+              "workingSet": 19406848
+            },
+            {
+              "pid": 2544,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 18440192,
+              "commit": 27631616,
+              "workingSet": 63590400
+            },
+            {
+              "pid": 30968,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 20791296,
+              "commit": 31125504,
+              "workingSet": 76566528
+            },
+            {
+              "pid": 23852,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 21233664,
+              "commit": 30392320,
+              "workingSet": 66330624
+            },
+            {
+              "pid": 32524,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 18472960,
+              "commit": 27713536,
+              "workingSet": 63578112
+            },
+            {
+              "pid": 30012,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 18411520,
+              "commit": 27590656,
+              "workingSet": 63565824
+            },
+            {
+              "pid": 10372,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 7131136,
+              "commit": 15323136,
+              "workingSet": 31932416
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:22.2199893Z",
+          "freeKiB": 4199572,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 4872,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 88244224,
+              "commit": 99069952,
+              "workingSet": 202387456
+            },
+            {
+              "pid": 24944,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 1699840,
+              "commit": 2723840,
+              "workingSet": 10469376
+            },
+            {
+              "pid": 2816,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 30760960,
+              "commit": 156614656,
+              "workingSet": 88289280
+            },
+            {
+              "pid": 20616,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 7213056,
+              "commit": 13107200,
+              "workingSet": 40267776
+            },
+            {
+              "pid": 25448,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 3026944,
+              "commit": 8491008,
+              "workingSet": 19406848
+            },
+            {
+              "pid": 2544,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 17752064,
+              "commit": 26939392,
+              "workingSet": 62922752
+            },
+            {
+              "pid": 30968,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 20791296,
+              "commit": 31125504,
+              "workingSet": 76578816
+            },
+            {
+              "pid": 23852,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 20516864,
+              "commit": 29704192,
+              "workingSet": 65634304
+            },
+            {
+              "pid": 32524,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 17707008,
+              "commit": 26914816,
+              "workingSet": 62832640
+            },
+            {
+              "pid": 30012,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 17698816,
+              "commit": 26906624,
+              "workingSet": 62873600
+            },
+            {
+              "pid": 10372,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 6770688,
+              "commit": 15032320,
+              "workingSet": 31596544
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:23.5730225Z",
+          "freeKiB": 4218056,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 4872,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 94253056,
+              "commit": 105480192,
+              "workingSet": 208445440
+            },
+            {
+              "pid": 24944,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 1699840,
+              "commit": 2723840,
+              "workingSet": 10469376
+            },
+            {
+              "pid": 2816,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 30760960,
+              "commit": 156614656,
+              "workingSet": 88289280
+            },
+            {
+              "pid": 20616,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 7213056,
+              "commit": 13107200,
+              "workingSet": 40280064
+            },
+            {
+              "pid": 25448,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 3026944,
+              "commit": 8491008,
+              "workingSet": 19406848
+            },
+            {
+              "pid": 2544,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 17752064,
+              "commit": 26939392,
+              "workingSet": 62922752
+            },
+            {
+              "pid": 30968,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 20791296,
+              "commit": 31125504,
+              "workingSet": 76578816
+            },
+            {
+              "pid": 23852,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 20516864,
+              "commit": 29704192,
+              "workingSet": 65634304
+            },
+            {
+              "pid": 32524,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 17707008,
+              "commit": 26914816,
+              "workingSet": 62832640
+            },
+            {
+              "pid": 30012,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 17698816,
+              "commit": 26906624,
+              "workingSet": 62873600
+            },
+            {
+              "pid": 10372,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 6770688,
+              "commit": 15032320,
+              "workingSet": 31596544
+            }
+          ]
+        }
+      ],
+      "pid": 4872,
+      "incomplete": [
+        {
+          "utc": "2026-12-24T14:31:19.4285339Z",
+          "freeKiB": 4266056,
+          "unmatched": [
+            28096
+          ],
+          "processes": [
+            {
+              "pid": 4872,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 78073856,
+              "commit": 88203264,
+              "workingSet": 191315968
+            },
+            {
+              "pid": 24944,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 1699840,
+              "commit": 2723840,
+              "workingSet": 10469376
+            },
+            {
+              "pid": 2816,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 30760960,
+              "commit": 156614656,
+              "workingSet": 88285184
+            },
+            {
+              "pid": 20616,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 7168000,
+              "commit": 13107200,
+              "workingSet": 40198144
+            },
+            {
+              "pid": 25448,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 3026944,
+              "commit": 8491008,
+              "workingSet": 19406848
+            },
+            {
+              "pid": 2544,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 18440192,
+              "commit": 27631616,
+              "workingSet": 63590400
+            },
+            {
+              "pid": 30968,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 20791296,
+              "commit": 31125504,
+              "workingSet": 76566528
+            },
+            {
+              "pid": 23852,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 21233664,
+              "commit": 30392320,
+              "workingSet": 66330624
+            },
+            {
+              "pid": 32524,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 18472960,
+              "commit": 27713536,
+              "workingSet": 63578112
+            },
+            {
+              "pid": 30012,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 18411520,
+              "commit": 27590656,
+              "workingSet": 63565824
+            },
+            {
+              "pid": 10372,
+              "parent": 4872,
+              "exe": "brave.exe",
+              "resident": 7131136,
+              "commit": 15323136,
+              "workingSet": 31932416
+            }
+          ]
+        }
+      ],
+      "resident": 235282432,
+      "commit": 439627776
+    },
+    {
+      "name": "Brave",
+      "round": 2,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "visible"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "visible"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:31:34.0161698Z",
+          "freeKiB": 4519336,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 18188,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77189120,
+              "commit": 85377024,
+              "workingSet": 190427136
+            },
+            {
+              "pid": 27372,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 1683456,
+              "commit": 2707456,
+              "workingSet": 10452992
+            },
+            {
+              "pid": 31780,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 31432704,
+              "commit": 155623424,
+              "workingSet": 88989696
+            },
+            {
+              "pid": 5836,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 7077888,
+              "commit": 13033472,
+              "workingSet": 40062976
+            },
+            {
+              "pid": 7004,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 3108864,
+              "commit": 9625600,
+              "workingSet": 19537920
+            },
+            {
+              "pid": 31236,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 18460672,
+              "commit": 27627520,
+              "workingSet": 63574016
+            },
+            {
+              "pid": 24464,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 20598784,
+              "commit": 30003200,
+              "workingSet": 76267520
+            },
+            {
+              "pid": 31136,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 21241856,
+              "commit": 30441472,
+              "workingSet": 66330624
+            },
+            {
+              "pid": 22144,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 18694144,
+              "commit": 29081600,
+              "workingSet": 64229376
+            },
+            {
+              "pid": 10048,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 18432000,
+              "commit": 27516928,
+              "workingSet": 63537152
+            },
+            {
+              "pid": 6000,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 7143424,
+              "commit": 15339520,
+              "workingSet": 31940608
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:36.8256143Z",
+          "freeKiB": 4435908,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 18188,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 92917760,
+              "commit": 101957632,
+              "workingSet": 207052800
+            },
+            {
+              "pid": 27372,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 1683456,
+              "commit": 2707456,
+              "workingSet": 10452992
+            },
+            {
+              "pid": 31780,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 31432704,
+              "commit": 155623424,
+              "workingSet": 88993792
+            },
+            {
+              "pid": 5836,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 7143424,
+              "commit": 13017088,
+              "workingSet": 40148992
+            },
+            {
+              "pid": 7004,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 3108864,
+              "commit": 9625600,
+              "workingSet": 19542016
+            },
+            {
+              "pid": 31236,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 17723392,
+              "commit": 26935296,
+              "workingSet": 62857216
+            },
+            {
+              "pid": 24464,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 20598784,
+              "commit": 30003200,
+              "workingSet": 76283904
+            },
+            {
+              "pid": 31136,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 20545536,
+              "commit": 29777920,
+              "workingSet": 65654784
+            },
+            {
+              "pid": 22144,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 17969152,
+              "commit": 28381184,
+              "workingSet": 63524864
+            },
+            {
+              "pid": 10048,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 17707008,
+              "commit": 26836992,
+              "workingSet": 62832640
+            },
+            {
+              "pid": 6000,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 6746112,
+              "commit": 15003648,
+              "workingSet": 31567872
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:38.1678489Z",
+          "freeKiB": 4464112,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 18188,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 95653888,
+              "commit": 105058304,
+              "workingSet": 209838080
+            },
+            {
+              "pid": 27372,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 1683456,
+              "commit": 2707456,
+              "workingSet": 10452992
+            },
+            {
+              "pid": 31780,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 31432704,
+              "commit": 155623424,
+              "workingSet": 88993792
+            },
+            {
+              "pid": 5836,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 7143424,
+              "commit": 13017088,
+              "workingSet": 40161280
+            },
+            {
+              "pid": 7004,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 3108864,
+              "commit": 9625600,
+              "workingSet": 19542016
+            },
+            {
+              "pid": 31236,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 17723392,
+              "commit": 26935296,
+              "workingSet": 62857216
+            },
+            {
+              "pid": 24464,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 20598784,
+              "commit": 30003200,
+              "workingSet": 76283904
+            },
+            {
+              "pid": 31136,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 20545536,
+              "commit": 29777920,
+              "workingSet": 65654784
+            },
+            {
+              "pid": 22144,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 17969152,
+              "commit": 28381184,
+              "workingSet": 63524864
+            },
+            {
+              "pid": 10048,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 17707008,
+              "commit": 26836992,
+              "workingSet": 62832640
+            },
+            {
+              "pid": 6000,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 6746112,
+              "commit": 15003648,
+              "workingSet": 31567872
+            }
+          ]
+        }
+      ],
+      "pid": 18188,
+      "incomplete": [
+        {
+          "utc": "2026-12-24T14:31:35.4482257Z",
+          "freeKiB": 4476868,
+          "unmatched": [
+            7756
+          ],
+          "processes": [
+            {
+              "pid": 18188,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77197312,
+              "commit": 85385216,
+              "workingSet": 190439424
+            },
+            {
+              "pid": 27372,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 1683456,
+              "commit": 2707456,
+              "workingSet": 10452992
+            },
+            {
+              "pid": 31780,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 31432704,
+              "commit": 155623424,
+              "workingSet": 88989696
+            },
+            {
+              "pid": 5836,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 7114752,
+              "commit": 12988416,
+              "workingSet": 40103936
+            },
+            {
+              "pid": 7004,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 3108864,
+              "commit": 9625600,
+              "workingSet": 19537920
+            },
+            {
+              "pid": 31236,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 18460672,
+              "commit": 27627520,
+              "workingSet": 63574016
+            },
+            {
+              "pid": 24464,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 20598784,
+              "commit": 30003200,
+              "workingSet": 76267520
+            },
+            {
+              "pid": 31136,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 21241856,
+              "commit": 30441472,
+              "workingSet": 66330624
+            },
+            {
+              "pid": 22144,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 18694144,
+              "commit": 29081600,
+              "workingSet": 64229376
+            },
+            {
+              "pid": 10048,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 18432000,
+              "commit": 27516928,
+              "workingSet": 63537152
+            },
+            {
+              "pid": 6000,
+              "parent": 18188,
+              "exe": "brave.exe",
+              "resident": 7143424,
+              "commit": 15339520,
+              "workingSet": 31940608
+            }
+          ]
+        }
+      ],
+      "resident": 237576192,
+      "commit": 439869440
+    },
+    {
+      "name": "Flow",
+      "round": 2,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:31:48.5794516Z",
+          "freeKiB": 4477496,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29920,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 42917888,
+              "commit": 51732480,
+              "workingSet": 133828608
+            },
+            {
+              "pid": 10732,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 31363072,
+              "commit": 142405632,
+              "workingSet": 88436736
+            },
+            {
+              "pid": 7680,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 7249920,
+              "commit": 14532608,
+              "workingSet": 36413440
+            },
+            {
+              "pid": 12896,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 3297280,
+              "commit": 8019968,
+              "workingSet": 19107840
+            },
+            {
+              "pid": 29320,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 20082688,
+              "commit": 30097408,
+              "workingSet": 67735552
+            },
+            {
+              "pid": 32284,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19148800,
+              "commit": 28422144,
+              "workingSet": 62185472
+            },
+            {
+              "pid": 24420,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19439616,
+              "commit": 30760960,
+              "workingSet": 63160320
+            },
+            {
+              "pid": 32168,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19161088,
+              "commit": 28430336,
+              "workingSet": 62193664
+            },
+            {
+              "pid": 25236,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19111936,
+              "commit": 27381760,
+              "workingSet": 62115840
+            },
+            {
+              "pid": 23324,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 24350720,
+              "commit": 33959936,
+              "workingSet": 75743232
+            },
+            {
+              "pid": 31648,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 10465280,
+              "commit": 19550208,
+              "workingSet": 40042496
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:49.9548593Z",
+          "freeKiB": 4471064,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29920,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 42917888,
+              "commit": 51732480,
+              "workingSet": 133828608
+            },
+            {
+              "pid": 10732,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 30449664,
+              "commit": 141492224,
+              "workingSet": 87523328
+            },
+            {
+              "pid": 7680,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 7294976,
+              "commit": 14602240,
+              "workingSet": 36511744
+            },
+            {
+              "pid": 12896,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 3297280,
+              "commit": 8019968,
+              "workingSet": 19107840
+            },
+            {
+              "pid": 29320,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 20086784,
+              "commit": 30101504,
+              "workingSet": 67739648
+            },
+            {
+              "pid": 32284,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19148800,
+              "commit": 28422144,
+              "workingSet": 62185472
+            },
+            {
+              "pid": 24420,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19447808,
+              "commit": 30769152,
+              "workingSet": 63168512
+            },
+            {
+              "pid": 32168,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19161088,
+              "commit": 28430336,
+              "workingSet": 62193664
+            },
+            {
+              "pid": 25236,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 19111936,
+              "commit": 27381760,
+              "workingSet": 62115840
+            },
+            {
+              "pid": 23324,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 24350720,
+              "commit": 33959936,
+              "workingSet": 75743232
+            },
+            {
+              "pid": 31648,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 10465280,
+              "commit": 19550208,
+              "workingSet": 40042496
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:31:51.2941060Z",
+          "freeKiB": 4458132,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29920,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 42962944,
+              "commit": 51773440,
+              "workingSet": 133885952
+            },
+            {
+              "pid": 10732,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 30371840,
+              "commit": 141414400,
+              "workingSet": 87453696
+            },
+            {
+              "pid": 7680,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 7294976,
+              "commit": 14602240,
+              "workingSet": 36536320
+            },
+            {
+              "pid": 12896,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 3297280,
+              "commit": 8019968,
+              "workingSet": 19107840
+            },
+            {
+              "pid": 29320,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 20086784,
+              "commit": 30101504,
+              "workingSet": 67751936
+            },
+            {
+              "pid": 32284,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 18227200,
+              "commit": 27586560,
+              "workingSet": 61272064
+            },
+            {
+              "pid": 24420,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 18497536,
+              "commit": 29884416,
+              "workingSet": 62226432
+            },
+            {
+              "pid": 32168,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 18214912,
+              "commit": 27570176,
+              "workingSet": 61255680
+            },
+            {
+              "pid": 25236,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 18169856,
+              "commit": 26517504,
+              "workingSet": 61181952
+            },
+            {
+              "pid": 23324,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 24350720,
+              "commit": 33959936,
+              "workingSet": 75751424
+            },
+            {
+              "pid": 31648,
+              "parent": 29920,
+              "exe": "softably_flow.exe",
+              "resident": 10465280,
+              "commit": 19550208,
+              "workingSet": 40050688
+            }
+          ]
+        }
+      ],
+      "pid": 29920,
+      "resident": 215732224,
+      "commit": 414461952
+    },
+    {
+      "name": "Flow",
+      "round": 3,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:32:01.8264898Z",
+          "freeKiB": 4519408,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 18660,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 43376640,
+              "commit": 52178944,
+              "workingSet": 135528448
+            },
+            {
+              "pid": 19252,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 30908416,
+              "commit": 145014784,
+              "workingSet": 90091520
+            },
+            {
+              "pid": 4316,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 7094272,
+              "commit": 14372864,
+              "workingSet": 36274176
+            },
+            {
+              "pid": 30176,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 3325952,
+              "commit": 8073216,
+              "workingSet": 19156992
+            },
+            {
+              "pid": 27644,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 16510976,
+              "commit": 24260608,
+              "workingSet": 63107072
+            },
+            {
+              "pid": 17868,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 19124224,
+              "commit": 28573696,
+              "workingSet": 62140416
+            },
+            {
+              "pid": 6264,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 22016000,
+              "commit": 31322112,
+              "workingSet": 65028096
+            },
+            {
+              "pid": 19956,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 19234816,
+              "commit": 28467200,
+              "workingSet": 62484480
+            },
+            {
+              "pid": 30832,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 19439616,
+              "commit": 30883840,
+              "workingSet": 63397888
+            },
+            {
+              "pid": 26528,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 21401600,
+              "commit": 31096832,
+              "workingSet": 72724480
+            },
+            {
+              "pid": 2576,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 10629120,
+              "commit": 19595264,
+              "workingSet": 40206336
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:03.3314354Z",
+          "freeKiB": 4487592,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 18660,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 43376640,
+              "commit": 52178944,
+              "workingSet": 135528448
+            },
+            {
+              "pid": 19252,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 30908416,
+              "commit": 145014784,
+              "workingSet": 90091520
+            },
+            {
+              "pid": 4316,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 7102464,
+              "commit": 14376960,
+              "workingSet": 36290560
+            },
+            {
+              "pid": 30176,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 3325952,
+              "commit": 8073216,
+              "workingSet": 19156992
+            },
+            {
+              "pid": 27644,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 16510976,
+              "commit": 24260608,
+              "workingSet": 63107072
+            },
+            {
+              "pid": 17868,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 19124224,
+              "commit": 28573696,
+              "workingSet": 62140416
+            },
+            {
+              "pid": 6264,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 22016000,
+              "commit": 31322112,
+              "workingSet": 65028096
+            },
+            {
+              "pid": 19956,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 19234816,
+              "commit": 28467200,
+              "workingSet": 62484480
+            },
+            {
+              "pid": 30832,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 19443712,
+              "commit": 30887936,
+              "workingSet": 63401984
+            },
+            {
+              "pid": 26528,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 21401600,
+              "commit": 31096832,
+              "workingSet": 72724480
+            },
+            {
+              "pid": 2576,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 10629120,
+              "commit": 19595264,
+              "workingSet": 40206336
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:04.7466449Z",
+          "freeKiB": 4449916,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 18660,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 43417600,
+              "commit": 52207616,
+              "workingSet": 135581696
+            },
+            {
+              "pid": 19252,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 30912512,
+              "commit": 145018880,
+              "workingSet": 90099712
+            },
+            {
+              "pid": 4316,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 7102464,
+              "commit": 14376960,
+              "workingSet": 36290560
+            },
+            {
+              "pid": 30176,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 3325952,
+              "commit": 8073216,
+              "workingSet": 19156992
+            },
+            {
+              "pid": 27644,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 16510976,
+              "commit": 24260608,
+              "workingSet": 63115264
+            },
+            {
+              "pid": 17868,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 18178048,
+              "commit": 27721728,
+              "workingSet": 61202432
+            },
+            {
+              "pid": 6264,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 21057536,
+              "commit": 30474240,
+              "workingSet": 64077824
+            },
+            {
+              "pid": 19956,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 18300928,
+              "commit": 27627520,
+              "workingSet": 61558784
+            },
+            {
+              "pid": 30832,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 18518016,
+              "commit": 30027776,
+              "workingSet": 62484480
+            },
+            {
+              "pid": 26528,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 21401600,
+              "commit": 31096832,
+              "workingSet": 72736768
+            },
+            {
+              "pid": 2576,
+              "parent": 18660,
+              "exe": "softably_flow.exe",
+              "resident": 10338304,
+              "commit": 19415040,
+              "workingSet": 39940096
+            }
+          ]
+        }
+      ],
+      "pid": 18660,
+      "resident": 213061632,
+      "commit": 413839360
+    },
+    {
+      "name": "Brave",
+      "round": 3,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:32:16.0901897Z",
+          "freeKiB": 4551396,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29728,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77279232,
+              "commit": 85241856,
+              "workingSet": 190963712
+            },
+            {
+              "pid": 19968,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 1732608,
+              "commit": 2777088,
+              "workingSet": 10506240
+            },
+            {
+              "pid": 11244,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 30326784,
+              "commit": 155369472,
+              "workingSet": 90693632
+            },
+            {
+              "pid": 31440,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 7266304,
+              "commit": 13172736,
+              "workingSet": 40280064
+            },
+            {
+              "pid": 28908,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 3055616,
+              "commit": 8515584,
+              "workingSet": 19451904
+            },
+            {
+              "pid": 9784,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 21209088,
+              "commit": 30339072,
+              "workingSet": 66326528
+            },
+            {
+              "pid": 25364,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 20586496,
+              "commit": 30048256,
+              "workingSet": 76582912
+            },
+            {
+              "pid": 32320,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 21196800,
+              "commit": 30347264,
+              "workingSet": 66326528
+            },
+            {
+              "pid": 32460,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 21164032,
+              "commit": 31416320,
+              "workingSet": 66273280
+            },
+            {
+              "pid": 5164,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 18362368,
+              "commit": 27496448,
+              "workingSet": 63463424
+            },
+            {
+              "pid": 14464,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 9928704,
+              "commit": 18157568,
+              "workingSet": 34742272
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:17.5409116Z",
+          "freeKiB": 4499636,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29728,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 87416832,
+              "commit": 96043008,
+              "workingSet": 202203136
+            },
+            {
+              "pid": 19968,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 1732608,
+              "commit": 2777088,
+              "workingSet": 10506240
+            },
+            {
+              "pid": 11244,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 30326784,
+              "commit": 155369472,
+              "workingSet": 90697728
+            },
+            {
+              "pid": 31440,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 7278592,
+              "commit": 13185024,
+              "workingSet": 40296448
+            },
+            {
+              "pid": 28908,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 3055616,
+              "commit": 8515584,
+              "workingSet": 19451904
+            },
+            {
+              "pid": 9784,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 21209088,
+              "commit": 30339072,
+              "workingSet": 66326528
+            },
+            {
+              "pid": 25364,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 20586496,
+              "commit": 30048256,
+              "workingSet": 76582912
+            },
+            {
+              "pid": 32320,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 21196800,
+              "commit": 30347264,
+              "workingSet": 66326528
+            },
+            {
+              "pid": 32460,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 21164032,
+              "commit": 31416320,
+              "workingSet": 66273280
+            },
+            {
+              "pid": 5164,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 18362368,
+              "commit": 27496448,
+              "workingSet": 63463424
+            },
+            {
+              "pid": 14464,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 9928704,
+              "commit": 18157568,
+              "workingSet": 34742272
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:18.8787136Z",
+          "freeKiB": 4509664,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29728,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 87416832,
+              "commit": 96043008,
+              "workingSet": 202219520
+            },
+            {
+              "pid": 19968,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 1732608,
+              "commit": 2777088,
+              "workingSet": 10506240
+            },
+            {
+              "pid": 11244,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 30326784,
+              "commit": 155369472,
+              "workingSet": 90697728
+            },
+            {
+              "pid": 31440,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 7278592,
+              "commit": 13185024,
+              "workingSet": 40312832
+            },
+            {
+              "pid": 28908,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 3055616,
+              "commit": 8515584,
+              "workingSet": 19456000
+            },
+            {
+              "pid": 9784,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 20508672,
+              "commit": 29650944,
+              "workingSet": 65646592
+            },
+            {
+              "pid": 25364,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 20586496,
+              "commit": 30048256,
+              "workingSet": 76599296
+            },
+            {
+              "pid": 32320,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 20488192,
+              "commit": 29667328,
+              "workingSet": 65638400
+            },
+            {
+              "pid": 32460,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 20467712,
+              "commit": 30715904,
+              "workingSet": 65597440
+            },
+            {
+              "pid": 5164,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 17686528,
+              "commit": 26816512,
+              "workingSet": 62808064
+            },
+            {
+              "pid": 14464,
+              "parent": 29728,
+              "exe": "brave.exe",
+              "resident": 9547776,
+              "commit": 17817600,
+              "workingSet": 34385920
+            }
+          ]
+        }
+      ],
+      "pid": 29728,
+      "resident": 239095808,
+      "commit": 440606720
+    },
+    {
+      "name": "Brave",
+      "round": 4,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "visible"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:32:29.4561895Z",
+          "freeKiB": 4325260,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 28236,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 73379840,
+              "commit": 82436096,
+              "workingSet": 184946688
+            },
+            {
+              "pid": 31036,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 1691648,
+              "commit": 2711552,
+              "workingSet": 10465280
+            },
+            {
+              "pid": 31712,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 30261248,
+              "commit": 161603584,
+              "workingSet": 91172864
+            },
+            {
+              "pid": 22924,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 7487488,
+              "commit": 13410304,
+              "workingSet": 40529920
+            },
+            {
+              "pid": 10256,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 3092480,
+              "commit": 8556544,
+              "workingSet": 19501056
+            },
+            {
+              "pid": 32216,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 21172224,
+              "commit": 30294016,
+              "workingSet": 66297856
+            },
+            {
+              "pid": 8052,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 21680128,
+              "commit": 30879744,
+              "workingSet": 72138752
+            },
+            {
+              "pid": 29140,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 18554880,
+              "commit": 28700672,
+              "workingSet": 63692800
+            },
+            {
+              "pid": 23376,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 18411520,
+              "commit": 27533312,
+              "workingSet": 63533056
+            },
+            {
+              "pid": 29792,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 18415616,
+              "commit": 27602944,
+              "workingSet": 63553536
+            },
+            {
+              "pid": 30116,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 7131136,
+              "commit": 15335424,
+              "workingSet": 32002048
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:32.2933846Z",
+          "freeKiB": 4254156,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 28236,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77467648,
+              "commit": 86511616,
+              "workingSet": 189435904
+            },
+            {
+              "pid": 31036,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 1691648,
+              "commit": 2711552,
+              "workingSet": 10465280
+            },
+            {
+              "pid": 31712,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 29814784,
+              "commit": 160743424,
+              "workingSet": 90218496
+            },
+            {
+              "pid": 22924,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 7548928,
+              "commit": 13488128,
+              "workingSet": 40615936
+            },
+            {
+              "pid": 10256,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 3092480,
+              "commit": 8556544,
+              "workingSet": 19505152
+            },
+            {
+              "pid": 32216,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 20463616,
+              "commit": 29614080,
+              "workingSet": 65609728
+            },
+            {
+              "pid": 8052,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 20353024,
+              "commit": 29265920,
+              "workingSet": 70455296
+            },
+            {
+              "pid": 29140,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 17727488,
+              "commit": 27906048,
+              "workingSet": 62885888
+            },
+            {
+              "pid": 23376,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 17698816,
+              "commit": 26849280,
+              "workingSet": 62832640
+            },
+            {
+              "pid": 29792,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 17690624,
+              "commit": 26906624,
+              "workingSet": 62849024
+            },
+            {
+              "pid": 30116,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 6729728,
+              "commit": 14995456,
+              "workingSet": 31625216
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:33.8288307Z",
+          "freeKiB": 4225956,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 28236,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77471744,
+              "commit": 86515712,
+              "workingSet": 189452288
+            },
+            {
+              "pid": 31036,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 1691648,
+              "commit": 2711552,
+              "workingSet": 10465280
+            },
+            {
+              "pid": 31712,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 29814784,
+              "commit": 154517504,
+              "workingSet": 90218496
+            },
+            {
+              "pid": 22924,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 7548928,
+              "commit": 13488128,
+              "workingSet": 40615936
+            },
+            {
+              "pid": 10256,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 3092480,
+              "commit": 8556544,
+              "workingSet": 19505152
+            },
+            {
+              "pid": 32216,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 20463616,
+              "commit": 29614080,
+              "workingSet": 65609728
+            },
+            {
+              "pid": 8052,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 20348928,
+              "commit": 29261824,
+              "workingSet": 70459392
+            },
+            {
+              "pid": 29140,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 17727488,
+              "commit": 27906048,
+              "workingSet": 62885888
+            },
+            {
+              "pid": 23376,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 17698816,
+              "commit": 26849280,
+              "workingSet": 62832640
+            },
+            {
+              "pid": 29792,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 17690624,
+              "commit": 26906624,
+              "workingSet": 62849024
+            },
+            {
+              "pid": 30116,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 6729728,
+              "commit": 14995456,
+              "workingSet": 31625216
+            }
+          ]
+        }
+      ],
+      "pid": 28236,
+      "incomplete": [
+        {
+          "utc": "2026-12-24T14:32:30.9101699Z",
+          "freeKiB": 4300560,
+          "unmatched": [
+            24412
+          ],
+          "processes": [
+            {
+              "pid": 28236,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77406208,
+              "commit": 86466560,
+              "workingSet": 189366272
+            },
+            {
+              "pid": 31036,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 1691648,
+              "commit": 2711552,
+              "workingSet": 10465280
+            },
+            {
+              "pid": 31712,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 30523392,
+              "commit": 161898496,
+              "workingSet": 90951680
+            },
+            {
+              "pid": 22924,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 7540736,
+              "commit": 13479936,
+              "workingSet": 40587264
+            },
+            {
+              "pid": 10256,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 3092480,
+              "commit": 8556544,
+              "workingSet": 19501056
+            },
+            {
+              "pid": 32216,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 21172224,
+              "commit": 30294016,
+              "workingSet": 66297856
+            },
+            {
+              "pid": 8052,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 21966848,
+              "commit": 31088640,
+              "workingSet": 72052736
+            },
+            {
+              "pid": 29140,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 18554880,
+              "commit": 28700672,
+              "workingSet": 63692800
+            },
+            {
+              "pid": 23376,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 18411520,
+              "commit": 27533312,
+              "workingSet": 63533056
+            },
+            {
+              "pid": 29792,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 18415616,
+              "commit": 27602944,
+              "workingSet": 63553536
+            },
+            {
+              "pid": 30116,
+              "parent": 28236,
+              "exe": "brave.exe",
+              "resident": 7131136,
+              "commit": 15335424,
+              "workingSet": 32002048
+            }
+          ]
+        }
+      ],
+      "resident": 220278784,
+      "commit": 427548672
+    },
+    {
+      "name": "Flow",
+      "round": 4,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:32:44.3782538Z",
+          "freeKiB": 4503192,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 24852,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 42438656,
+              "commit": 52170752,
+              "workingSet": 133341184
+            },
+            {
+              "pid": 29048,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 31805440,
+              "commit": 144064512,
+              "workingSet": 91025408
+            },
+            {
+              "pid": 6528,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 7372800,
+              "commit": 14663680,
+              "workingSet": 36749312
+            },
+            {
+              "pid": 27968,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 3309568,
+              "commit": 9084928,
+              "workingSet": 19140608
+            },
+            {
+              "pid": 30684,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 16732160,
+              "commit": 25497600,
+              "workingSet": 63422464
+            },
+            {
+              "pid": 31728,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 21921792,
+              "commit": 30154752,
+              "workingSet": 64966656
+            },
+            {
+              "pid": 24904,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 19132416,
+              "commit": 27467776,
+              "workingSet": 62148608
+            },
+            {
+              "pid": 29716,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 19161088,
+              "commit": 28446720,
+              "workingSet": 62177280
+            },
+            {
+              "pid": 22912,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 19247104,
+              "commit": 27480064,
+              "workingSet": 62263296
+            },
+            {
+              "pid": 24568,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 24109056,
+              "commit": 33464320,
+              "workingSet": 75526144
+            },
+            {
+              "pid": 12896,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22507520,
+              "workingSet": 42954752
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:45.7782182Z",
+          "freeKiB": 4446476,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 24852,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 42438656,
+              "commit": 52170752,
+              "workingSet": 133341184
+            },
+            {
+              "pid": 29048,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 31809536,
+              "commit": 144068608,
+              "workingSet": 91029504
+            },
+            {
+              "pid": 6528,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 7413760,
+              "commit": 14708736,
+              "workingSet": 36798464
+            },
+            {
+              "pid": 27968,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 3309568,
+              "commit": 9084928,
+              "workingSet": 19140608
+            },
+            {
+              "pid": 30684,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 16732160,
+              "commit": 25497600,
+              "workingSet": 63422464
+            },
+            {
+              "pid": 31728,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 21921792,
+              "commit": 30154752,
+              "workingSet": 64966656
+            },
+            {
+              "pid": 24904,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 19132416,
+              "commit": 27467776,
+              "workingSet": 62148608
+            },
+            {
+              "pid": 29716,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 19161088,
+              "commit": 28446720,
+              "workingSet": 62177280
+            },
+            {
+              "pid": 22912,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 19247104,
+              "commit": 27480064,
+              "workingSet": 62263296
+            },
+            {
+              "pid": 24568,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 24109056,
+              "commit": 33464320,
+              "workingSet": 75526144
+            },
+            {
+              "pid": 12896,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22507520,
+              "workingSet": 42954752
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:47.1477938Z",
+          "freeKiB": 4460136,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 24852,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 42516480,
+              "commit": 52215808,
+              "workingSet": 133431296
+            },
+            {
+              "pid": 29048,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 31813632,
+              "commit": 144072704,
+              "workingSet": 91037696
+            },
+            {
+              "pid": 6528,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 7413760,
+              "commit": 14708736,
+              "workingSet": 36802560
+            },
+            {
+              "pid": 27968,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 3309568,
+              "commit": 9084928,
+              "workingSet": 19140608
+            },
+            {
+              "pid": 30684,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 16732160,
+              "commit": 25497600,
+              "workingSet": 63434752
+            },
+            {
+              "pid": 31728,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 20967424,
+              "commit": 29286400,
+              "workingSet": 64020480
+            },
+            {
+              "pid": 24904,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 18202624,
+              "commit": 26611712,
+              "workingSet": 61227008
+            },
+            {
+              "pid": 29716,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 18239488,
+              "commit": 27602944,
+              "workingSet": 61263872
+            },
+            {
+              "pid": 22912,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 18321408,
+              "commit": 26636288,
+              "workingSet": 61345792
+            },
+            {
+              "pid": 24568,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 24109056,
+              "commit": 33464320,
+              "workingSet": 75534336
+            },
+            {
+              "pid": 12896,
+              "parent": 24852,
+              "exe": "softably_flow.exe",
+              "resident": 13156352,
+              "commit": 22335488,
+              "workingSet": 42745856
+            }
+          ]
+        }
+      ],
+      "pid": 24852,
+      "resident": 218619904,
+      "commit": 415002624
+    },
+    {
+      "name": "Flow",
+      "round": 5,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:32:58.3229549Z",
+          "freeKiB": 4486788,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32200,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 40775680,
+              "commit": 50311168,
+              "workingSet": 130080768
+            },
+            {
+              "pid": 21364,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 30453760,
+              "commit": 144621568,
+              "workingSet": 87556096
+            },
+            {
+              "pid": 2168,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 7200768,
+              "commit": 14487552,
+              "workingSet": 36319232
+            },
+            {
+              "pid": 24940,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 3366912,
+              "commit": 8097792,
+              "workingSet": 19177472
+            },
+            {
+              "pid": 24284,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 16019456,
+              "commit": 25051136,
+              "workingSet": 61984768
+            },
+            {
+              "pid": 31608,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 22003712,
+              "commit": 30212096,
+              "workingSet": 65011712
+            },
+            {
+              "pid": 30356,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 19140608,
+              "commit": 28446720,
+              "workingSet": 62156800
+            },
+            {
+              "pid": 27288,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 19148800,
+              "commit": 27406336,
+              "workingSet": 62152704
+            },
+            {
+              "pid": 29356,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 19279872,
+              "commit": 27582464,
+              "workingSet": 62312448
+            },
+            {
+              "pid": 31880,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 21377024,
+              "commit": 29999104,
+              "workingSet": 72695808
+            },
+            {
+              "pid": 27692,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 13406208,
+              "commit": 22462464,
+              "workingSet": 42979328
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:32:59.7053541Z",
+          "freeKiB": 4480280,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32200,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 40775680,
+              "commit": 50311168,
+              "workingSet": 130080768
+            },
+            {
+              "pid": 21364,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 30457856,
+              "commit": 144625664,
+              "workingSet": 87560192
+            },
+            {
+              "pid": 2168,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 7204864,
+              "commit": 14491648,
+              "workingSet": 36323328
+            },
+            {
+              "pid": 24940,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 3366912,
+              "commit": 8097792,
+              "workingSet": 19177472
+            },
+            {
+              "pid": 24284,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 16019456,
+              "commit": 25051136,
+              "workingSet": 61984768
+            },
+            {
+              "pid": 31608,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 22003712,
+              "commit": 30212096,
+              "workingSet": 65011712
+            },
+            {
+              "pid": 30356,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 19140608,
+              "commit": 28446720,
+              "workingSet": 62156800
+            },
+            {
+              "pid": 27288,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 19148800,
+              "commit": 27406336,
+              "workingSet": 62152704
+            },
+            {
+              "pid": 29356,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 19279872,
+              "commit": 27582464,
+              "workingSet": 62312448
+            },
+            {
+              "pid": 31880,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 21377024,
+              "commit": 29999104,
+              "workingSet": 72695808
+            },
+            {
+              "pid": 27692,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 13406208,
+              "commit": 22462464,
+              "workingSet": 42979328
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:33:01.0717783Z",
+          "freeKiB": 4480464,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32200,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 40939520,
+              "commit": 50479104,
+              "workingSet": 130256896
+            },
+            {
+              "pid": 21364,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 30457856,
+              "commit": 144625664,
+              "workingSet": 87564288
+            },
+            {
+              "pid": 2168,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 7204864,
+              "commit": 14491648,
+              "workingSet": 36327424
+            },
+            {
+              "pid": 24940,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 3366912,
+              "commit": 8097792,
+              "workingSet": 19177472
+            },
+            {
+              "pid": 24284,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 16019456,
+              "commit": 25051136,
+              "workingSet": 61992960
+            },
+            {
+              "pid": 31608,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 21069824,
+              "commit": 29364224,
+              "workingSet": 64086016
+            },
+            {
+              "pid": 30356,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 18186240,
+              "commit": 27561984,
+              "workingSet": 61210624
+            },
+            {
+              "pid": 27288,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 18202624,
+              "commit": 26554368,
+              "workingSet": 61214720
+            },
+            {
+              "pid": 29356,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 18329600,
+              "commit": 26726400,
+              "workingSet": 61370368
+            },
+            {
+              "pid": 31880,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 21377024,
+              "commit": 29999104,
+              "workingSet": 72704000
+            },
+            {
+              "pid": 27692,
+              "parent": 32200,
+              "exe": "softably_flow.exe",
+              "resident": 13406208,
+              "commit": 22462464,
+              "workingSet": 42987520
+            }
+          ]
+        }
+      ],
+      "pid": 32200,
+      "resident": 212172800,
+      "commit": 408678400
+    },
+    {
+      "name": "Brave",
+      "round": 5,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "715",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "771",
+            "visibility": "hidden"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:33:13.7682894Z",
+          "freeKiB": 4406736,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 26000,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 76963840,
+              "commit": 85037056,
+              "workingSet": 188514304
+            },
+            {
+              "pid": 6664,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 1736704,
+              "commit": 2772992,
+              "workingSet": 10510336
+            },
+            {
+              "pid": 28668,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 31559680,
+              "commit": 157245440,
+              "workingSet": 91828224
+            },
+            {
+              "pid": 30004,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 7278592,
+              "commit": 13230080,
+              "workingSet": 40321024
+            },
+            {
+              "pid": 4028,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 3072000,
+              "commit": 8536064,
+              "workingSet": 19484672
+            },
+            {
+              "pid": 15184,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 21491712,
+              "commit": 31907840,
+              "workingSet": 77463552
+            },
+            {
+              "pid": 28396,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18309120,
+              "commit": 27537408,
+              "workingSet": 63406080
+            },
+            {
+              "pid": 26564,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18395136,
+              "commit": 28639232,
+              "workingSet": 63524864
+            },
+            {
+              "pid": 9292,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18374656,
+              "commit": 28540928,
+              "workingSet": 63479808
+            },
+            {
+              "pid": 3896,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18341888,
+              "commit": 27545600,
+              "workingSet": 63438848
+            },
+            {
+              "pid": 30040,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 9891840,
+              "commit": 18120704,
+              "workingSet": 34697216
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:33:15.1376533Z",
+          "freeKiB": 4416528,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 26000,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77508608,
+              "commit": 85237760,
+              "workingSet": 189440000
+            },
+            {
+              "pid": 6664,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 1736704,
+              "commit": 2772992,
+              "workingSet": 10510336
+            },
+            {
+              "pid": 28668,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 31150080,
+              "commit": 156835840,
+              "workingSet": 91422720
+            },
+            {
+              "pid": 30004,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 7315456,
+              "commit": 13266944,
+              "workingSet": 40378368
+            },
+            {
+              "pid": 4028,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 3072000,
+              "commit": 8536064,
+              "workingSet": 19484672
+            },
+            {
+              "pid": 15184,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 20430848,
+              "commit": 30756864,
+              "workingSet": 76414976
+            },
+            {
+              "pid": 28396,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17633280,
+              "commit": 26836992,
+              "workingSet": 62750720
+            },
+            {
+              "pid": 26564,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17727488,
+              "commit": 27947008,
+              "workingSet": 62881792
+            },
+            {
+              "pid": 9292,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17674240,
+              "commit": 27852800,
+              "workingSet": 62803968
+            },
+            {
+              "pid": 3896,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17694720,
+              "commit": 26865664,
+              "workingSet": 62816256
+            },
+            {
+              "pid": 30040,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 9531392,
+              "commit": 17788928,
+              "workingSet": 34361344
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:33:16.4807521Z",
+          "freeKiB": 4418516,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 26000,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 77508608,
+              "commit": 85237760,
+              "workingSet": 189378560
+            },
+            {
+              "pid": 6664,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 1736704,
+              "commit": 2772992,
+              "workingSet": 10510336
+            },
+            {
+              "pid": 28668,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 31150080,
+              "commit": 156835840,
+              "workingSet": 91422720
+            },
+            {
+              "pid": 30004,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 7315456,
+              "commit": 13266944,
+              "workingSet": 40386560
+            },
+            {
+              "pid": 4028,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 3072000,
+              "commit": 8536064,
+              "workingSet": 19484672
+            },
+            {
+              "pid": 15184,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 20430848,
+              "commit": 30756864,
+              "workingSet": 76423168
+            },
+            {
+              "pid": 28396,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17633280,
+              "commit": 26836992,
+              "workingSet": 62750720
+            },
+            {
+              "pid": 26564,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17727488,
+              "commit": 27947008,
+              "workingSet": 62881792
+            },
+            {
+              "pid": 9292,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17674240,
+              "commit": 27852800,
+              "workingSet": 62803968
+            },
+            {
+              "pid": 3896,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 17694720,
+              "commit": 26865664,
+              "workingSet": 62816256
+            },
+            {
+              "pid": 30040,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 9531392,
+              "commit": 17788928,
+              "workingSet": 34361344
+            }
+          ]
+        }
+      ],
+      "pid": 26000,
+      "incomplete": [
+        {
+          "utc": "2026-12-24T14:33:12.2854467Z",
+          "freeKiB": 4496088,
+          "unmatched": [
+            24156
+          ],
+          "processes": [
+            {
+              "pid": 26000,
+              "parent": 28616,
+              "exe": "brave.exe",
+              "resident": 68382720,
+              "commit": 77221888,
+              "workingSet": 179732480
+            },
+            {
+              "pid": 6664,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 1736704,
+              "commit": 2772992,
+              "workingSet": 10510336
+            },
+            {
+              "pid": 28668,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 31559680,
+              "commit": 157245440,
+              "workingSet": 91828224
+            },
+            {
+              "pid": 30004,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 7249920,
+              "commit": 13201408,
+              "workingSet": 40255488
+            },
+            {
+              "pid": 4028,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 3072000,
+              "commit": 8536064,
+              "workingSet": 19484672
+            },
+            {
+              "pid": 15184,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 21491712,
+              "commit": 31907840,
+              "workingSet": 77463552
+            },
+            {
+              "pid": 28396,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18309120,
+              "commit": 27537408,
+              "workingSet": 63406080
+            },
+            {
+              "pid": 26564,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18395136,
+              "commit": 28639232,
+              "workingSet": 63524864
+            },
+            {
+              "pid": 9292,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18374656,
+              "commit": 28540928,
+              "workingSet": 63479808
+            },
+            {
+              "pid": 3896,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 18341888,
+              "commit": 27545600,
+              "workingSet": 63438848
+            },
+            {
+              "pid": 30040,
+              "parent": 26000,
+              "exe": "brave.exe",
+              "resident": 9891840,
+              "commit": 18120704,
+              "workingSet": 34697216
+            }
+          ]
+        }
+      ],
+      "resident": 221474816,
+      "commit": 424697856
+    }
+  ],
+  "fixtureSHA256": "6a46f997826b9c7d3df7d1f69b3021e7931181bd3f2f37df7ef370e4e99dc2af",
+  "end": "2026-12-24T14:33:18.775Z"
+}

@@ -1,0 +1,3081 @@
+{
+  "start": "2026-12-24T14:35:48.011Z",
+  "machine": {
+    "os": "Microsoft Windows 11 Pro",
+    "build": "26300",
+    "cpu": "AMD Ryzen 5 PRO 4650G with Radeon Graphics",
+    "physicalKiB": 16559424,
+    "freeKiB": 4635136
+  },
+  "tabs": 5,
+  "rounds": 3,
+  "hashes": {
+    "scripts/ram-sleep.mjs": "d3304d618b9baa499130d226f11733f0a5d5c51c3fa7fae347fd72ac0228d7e1",
+    "scripts/cdp.mjs": "a519b1bb0f0e3e5d62415386ab21fe0a7e4a24c54c322485d340b3729ba2257a",
+    "scripts/ram-sample.ps1": "c3f26aef324e755e55a6ba46d8de5fee067bc25fc452ab1970b7b533b9400c91",
+    "target/automation/release/softably_flow.dll": "5ad1745e836f6806fbd0202b8842025cb11a30ba7f9a549d2edeca9456965d74",
+    "target/automation/release/libcef.dll": "75d159c9ed66a0425742e417a9dbda917dc521f9a4275c51c6a9b1690cd23184"
+  },
+  "trials": [
+    {
+      "name": "performance",
+      "round": 1,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:36:02.0232077Z",
+          "freeKiB": 4123660,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 11184,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44392448,
+              "commit": 53211136,
+              "workingSet": 136187904
+            },
+            {
+              "pid": 31020,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 37322752,
+              "commit": 193314816,
+              "workingSet": 94875648
+            },
+            {
+              "pid": 5800,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 7413760,
+              "commit": 14716928,
+              "workingSet": 36724736
+            },
+            {
+              "pid": 22692,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 3256320,
+              "commit": 7979008,
+              "workingSet": 19066880
+            },
+            {
+              "pid": 7384,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21622784,
+              "commit": 30699520,
+              "workingSet": 69750784
+            },
+            {
+              "pid": 27888,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 10256384,
+              "commit": 19320832,
+              "workingSet": 39837696
+            },
+            {
+              "pid": 1680,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 24219648,
+              "commit": 33861632,
+              "workingSet": 74928128
+            },
+            {
+              "pid": 30284,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21524480,
+              "commit": 32145408,
+              "workingSet": 73052160
+            },
+            {
+              "pid": 7268,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21184512,
+              "commit": 30830592,
+              "workingSet": 72024064
+            },
+            {
+              "pid": 22000,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 23994368,
+              "commit": 33673216,
+              "workingSet": 74821632
+            },
+            {
+              "pid": 23584,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21921792,
+              "commit": 30728192,
+              "workingSet": 73658368
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:03.4307167Z",
+          "freeKiB": 4098580,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 11184,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44429312,
+              "commit": 53256192,
+              "workingSet": 136224768
+            },
+            {
+              "pid": 31020,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 36012032,
+              "commit": 193183744,
+              "workingSet": 93564928
+            },
+            {
+              "pid": 5800,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 7417856,
+              "commit": 14721024,
+              "workingSet": 36728832
+            },
+            {
+              "pid": 22692,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 3256320,
+              "commit": 7979008,
+              "workingSet": 19066880
+            },
+            {
+              "pid": 7384,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21622784,
+              "commit": 30699520,
+              "workingSet": 69750784
+            },
+            {
+              "pid": 27888,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 10256384,
+              "commit": 19320832,
+              "workingSet": 39837696
+            },
+            {
+              "pid": 1680,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 22781952,
+              "commit": 32354304,
+              "workingSet": 73498624
+            },
+            {
+              "pid": 30284,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 20049920,
+              "commit": 30597120,
+              "workingSet": 71585792
+            },
+            {
+              "pid": 7268,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21184512,
+              "commit": 30830592,
+              "workingSet": 72032256
+            },
+            {
+              "pid": 22000,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 23994368,
+              "commit": 33673216,
+              "workingSet": 74821632
+            },
+            {
+              "pid": 23584,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21921792,
+              "commit": 30728192,
+              "workingSet": 73658368
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:04.7592513Z",
+          "freeKiB": 4086064,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 11184,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44429312,
+              "commit": 53256192,
+              "workingSet": 136241152
+            },
+            {
+              "pid": 31020,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 34050048,
+              "commit": 192663552,
+              "workingSet": 91602944
+            },
+            {
+              "pid": 5800,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 7417856,
+              "commit": 14721024,
+              "workingSet": 36728832
+            },
+            {
+              "pid": 22692,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 3256320,
+              "commit": 7979008,
+              "workingSet": 19066880
+            },
+            {
+              "pid": 7384,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21622784,
+              "commit": 30699520,
+              "workingSet": 69750784
+            },
+            {
+              "pid": 27888,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 10256384,
+              "commit": 19320832,
+              "workingSet": 39837696
+            },
+            {
+              "pid": 1680,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 22781952,
+              "commit": 32354304,
+              "workingSet": 73498624
+            },
+            {
+              "pid": 30284,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 20049920,
+              "commit": 30597120,
+              "workingSet": 71585792
+            },
+            {
+              "pid": 7268,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 19681280,
+              "commit": 29237248,
+              "workingSet": 70529024
+            },
+            {
+              "pid": 22000,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 22552576,
+              "commit": 32133120,
+              "workingSet": 73388032
+            },
+            {
+              "pid": 23584,
+              "parent": 11184,
+              "exe": "softably_flow.exe",
+              "resident": 21921792,
+              "commit": 30728192,
+              "workingSet": 73666560
+            }
+          ]
+        }
+      ],
+      "pid": 11184,
+      "before": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "after": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sleeping": 0,
+      "resident": 232927232,
+      "commit": 477343744
+    },
+    {
+      "name": "eco",
+      "round": 1,
+      "acks": {
+        "before": {
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:36:17.2090191Z",
+          "freeKiB": 4364636,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29892,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44048384,
+              "commit": 54423552,
+              "workingSet": 135757824
+            },
+            {
+              "pid": 30436,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 38707200,
+              "commit": 183017472,
+              "workingSet": 96530432
+            },
+            {
+              "pid": 24672,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 7086080,
+              "commit": 14364672,
+              "workingSet": 36352000
+            },
+            {
+              "pid": 32068,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 3301376,
+              "commit": 8024064,
+              "workingSet": 19312640
+            },
+            {
+              "pid": 2432,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21872640,
+              "commit": 29982720,
+              "workingSet": 70164480
+            },
+            {
+              "pid": 28540,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 10448896,
+              "commit": 19546112,
+              "workingSet": 40054784
+            },
+            {
+              "pid": 2848,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21311488,
+              "commit": 30027776,
+              "workingSet": 72101888
+            },
+            {
+              "pid": 4004,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21311488,
+              "commit": 29949952,
+              "workingSet": 72110080
+            },
+            {
+              "pid": 24912,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21168128,
+              "commit": 30826496,
+              "workingSet": 71979008
+            },
+            {
+              "pid": 9028,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 24092672,
+              "commit": 32702464,
+              "workingSet": 75436032
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:18.7076422Z",
+          "freeKiB": 4587712,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29892,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44113920,
+              "commit": 54497280,
+              "workingSet": 135835648
+            },
+            {
+              "pid": 30436,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 38707200,
+              "commit": 183017472,
+              "workingSet": 96534528
+            },
+            {
+              "pid": 24672,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 7086080,
+              "commit": 14364672,
+              "workingSet": 36352000
+            },
+            {
+              "pid": 32068,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 3301376,
+              "commit": 8024064,
+              "workingSet": 19316736
+            },
+            {
+              "pid": 2432,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21872640,
+              "commit": 29982720,
+              "workingSet": 70172672
+            },
+            {
+              "pid": 28540,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 10219520,
+              "commit": 19353600,
+              "workingSet": 39845888
+            },
+            {
+              "pid": 2848,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21311488,
+              "commit": 30027776,
+              "workingSet": 72101888
+            },
+            {
+              "pid": 4004,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21311488,
+              "commit": 29949952,
+              "workingSet": 72110080
+            },
+            {
+              "pid": 24912,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21168128,
+              "commit": 30826496,
+              "workingSet": 71979008
+            },
+            {
+              "pid": 9028,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 24092672,
+              "commit": 32702464,
+              "workingSet": 75436032
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:20.1301281Z",
+          "freeKiB": 4556372,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 29892,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44113920,
+              "commit": 54497280,
+              "workingSet": 135835648
+            },
+            {
+              "pid": 30436,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 37613568,
+              "commit": 183021568,
+              "workingSet": 95440896
+            },
+            {
+              "pid": 24672,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 7086080,
+              "commit": 14364672,
+              "workingSet": 36360192
+            },
+            {
+              "pid": 32068,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 3301376,
+              "commit": 8024064,
+              "workingSet": 19316736
+            },
+            {
+              "pid": 2432,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 21872640,
+              "commit": 29982720,
+              "workingSet": 70172672
+            },
+            {
+              "pid": 28540,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 10219520,
+              "commit": 19353600,
+              "workingSet": 39845888
+            },
+            {
+              "pid": 2848,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 19832832,
+              "commit": 28479488,
+              "workingSet": 70631424
+            },
+            {
+              "pid": 4004,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 19795968,
+              "commit": 28344320,
+              "workingSet": 70602752
+            },
+            {
+              "pid": 24912,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 19681280,
+              "commit": 29241344,
+              "workingSet": 70500352
+            },
+            {
+              "pid": 9028,
+              "parent": 29892,
+              "exe": "softably_flow.exe",
+              "resident": 24092672,
+              "commit": 32702464,
+              "workingSet": 75444224
+            }
+          ]
+        }
+      ],
+      "pid": 29892,
+      "before": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "after": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "sleeping": 1,
+      "wakeVerified": true,
+      "resident": 213184512,
+      "commit": 432746496
+    },
+    {
+      "name": "ultra_eco",
+      "round": 1,
+      "acks": {
+        "before": {
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:36:32.4267715Z",
+          "freeKiB": 4561080,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31672,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 40865792,
+              "commit": 50626560,
+              "workingSet": 132595712
+            },
+            {
+              "pid": 25132,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 36614144,
+              "commit": 164560896,
+              "workingSet": 94240768
+            },
+            {
+              "pid": 10836,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 6823936,
+              "commit": 14163968,
+              "workingSet": 36106240
+            },
+            {
+              "pid": 25628,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 3231744,
+              "commit": 7950336,
+              "workingSet": 19247104
+            },
+            {
+              "pid": 28468,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 21897216,
+              "commit": 31334400,
+              "workingSet": 70029312
+            },
+            {
+              "pid": 27680,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22511616,
+              "workingSet": 42958848
+            },
+            {
+              "pid": 30504,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 24391680,
+              "commit": 35180544,
+              "workingSet": 75993088
+            },
+            {
+              "pid": 13320,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 25104384,
+              "commit": 36892672,
+              "workingSet": 77570048
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:33.9084711Z",
+          "freeKiB": 4557764,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31672,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 39182336,
+              "commit": 48930816,
+              "workingSet": 130924544
+            },
+            {
+              "pid": 25132,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 34848768,
+              "commit": 162906112,
+              "workingSet": 92479488
+            },
+            {
+              "pid": 10836,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 6832128,
+              "commit": 14172160,
+              "workingSet": 36114432
+            },
+            {
+              "pid": 25628,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 3231744,
+              "commit": 7950336,
+              "workingSet": 19247104
+            },
+            {
+              "pid": 28468,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 21897216,
+              "commit": 31334400,
+              "workingSet": 70037504
+            },
+            {
+              "pid": 27680,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 13127680,
+              "commit": 22282240,
+              "workingSet": 42721280
+            },
+            {
+              "pid": 30504,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 24399872,
+              "commit": 35188736,
+              "workingSet": 76034048
+            },
+            {
+              "pid": 13320,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 25120768,
+              "commit": 36909056,
+              "workingSet": 77586432
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:35.2552193Z",
+          "freeKiB": 4553684,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31672,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 39239680,
+              "commit": 48988160,
+              "workingSet": 130981888
+            },
+            {
+              "pid": 25132,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 34848768,
+              "commit": 162906112,
+              "workingSet": 92479488
+            },
+            {
+              "pid": 10836,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 6832128,
+              "commit": 14172160,
+              "workingSet": 36122624
+            },
+            {
+              "pid": 25628,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 3231744,
+              "commit": 7950336,
+              "workingSet": 19247104
+            },
+            {
+              "pid": 28468,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 21897216,
+              "commit": 31334400,
+              "workingSet": 70037504
+            },
+            {
+              "pid": 27680,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 13127680,
+              "commit": 22282240,
+              "workingSet": 42721280
+            },
+            {
+              "pid": 30504,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 22892544,
+              "commit": 33579008,
+              "workingSet": 74534912
+            },
+            {
+              "pid": 13320,
+              "parent": 31672,
+              "exe": "softably_flow.exe",
+              "resident": 25133056,
+              "commit": 36921344,
+              "workingSet": 77606912
+            }
+          ]
+        }
+      ],
+      "pid": 31672,
+      "before": [
+        4,
+        5
+      ],
+      "after": [
+        4,
+        5
+      ],
+      "sleeping": 3,
+      "wakeVerified": true,
+      "resident": 168640512,
+      "commit": 359673856
+    },
+    {
+      "name": "eco",
+      "round": 2,
+      "acks": {
+        "before": {
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:36:47.5885579Z",
+          "freeKiB": 4529288,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31880,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 43008000,
+              "commit": 53796864,
+              "workingSet": 133222400
+            },
+            {
+              "pid": 26528,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 36827136,
+              "commit": 179961856,
+              "workingSet": 94605312
+            },
+            {
+              "pid": 28120,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 7057408,
+              "commit": 14352384,
+              "workingSet": 36438016
+            },
+            {
+              "pid": 11848,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 3407872,
+              "commit": 8146944,
+              "workingSet": 19419136
+            },
+            {
+              "pid": 32084,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21471232,
+              "commit": 31739904,
+              "workingSet": 70496256
+            },
+            {
+              "pid": 5028,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 10620928,
+              "commit": 19664896,
+              "workingSet": 40181760
+            },
+            {
+              "pid": 23120,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 24096768,
+              "commit": 33742848,
+              "workingSet": 74903552
+            },
+            {
+              "pid": 17960,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 20529152,
+              "commit": 30121984,
+              "workingSet": 71335936
+            },
+            {
+              "pid": 31900,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21245952,
+              "commit": 29855744,
+              "workingSet": 72056832
+            },
+            {
+              "pid": 28160,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21282816,
+              "commit": 32002048,
+              "workingSet": 72511488
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:49.0280410Z",
+          "freeKiB": 4603656,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31880,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 43073536,
+              "commit": 53870592,
+              "workingSet": 133300224
+            },
+            {
+              "pid": 26528,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 36827136,
+              "commit": 179961856,
+              "workingSet": 94609408
+            },
+            {
+              "pid": 28120,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 7057408,
+              "commit": 14352384,
+              "workingSet": 36438016
+            },
+            {
+              "pid": 11848,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 3407872,
+              "commit": 8146944,
+              "workingSet": 19423232
+            },
+            {
+              "pid": 32084,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21483520,
+              "commit": 31752192,
+              "workingSet": 70516736
+            },
+            {
+              "pid": 5028,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 10620928,
+              "commit": 19664896,
+              "workingSet": 40189952
+            },
+            {
+              "pid": 23120,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 24096768,
+              "commit": 33742848,
+              "workingSet": 74903552
+            },
+            {
+              "pid": 17960,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 20529152,
+              "commit": 30121984,
+              "workingSet": 71335936
+            },
+            {
+              "pid": 31900,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21245952,
+              "commit": 29855744,
+              "workingSet": 72056832
+            },
+            {
+              "pid": 28160,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21282816,
+              "commit": 32002048,
+              "workingSet": 72511488
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:36:50.4345947Z",
+          "freeKiB": 4518744,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 31880,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 43073536,
+              "commit": 53870592,
+              "workingSet": 133304320
+            },
+            {
+              "pid": 26528,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 35786752,
+              "commit": 179965952,
+              "workingSet": 93569024
+            },
+            {
+              "pid": 28120,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 7065600,
+              "commit": 14360576,
+              "workingSet": 36454400
+            },
+            {
+              "pid": 11848,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 3407872,
+              "commit": 8146944,
+              "workingSet": 19423232
+            },
+            {
+              "pid": 32084,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21491712,
+              "commit": 31760384,
+              "workingSet": 70524928
+            },
+            {
+              "pid": 5028,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 10207232,
+              "commit": 19316736,
+              "workingSet": 39792640
+            },
+            {
+              "pid": 23120,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 22618112,
+              "commit": 32174080,
+              "workingSet": 73437184
+            },
+            {
+              "pid": 17960,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 19791872,
+              "commit": 29429760,
+              "workingSet": 70606848
+            },
+            {
+              "pid": 31900,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 19742720,
+              "commit": 28262400,
+              "workingSet": 70561792
+            },
+            {
+              "pid": 28160,
+              "parent": 31880,
+              "exe": "softably_flow.exe",
+              "resident": 21282816,
+              "commit": 32002048,
+              "workingSet": 72523776
+            }
+          ]
+        }
+      ],
+      "pid": 31880,
+      "before": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "after": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "sleeping": 1,
+      "wakeVerified": true,
+      "resident": 209547264,
+      "commit": 433385472
+    },
+    {
+      "name": "ultra_eco",
+      "round": 2,
+      "acks": {
+        "before": {
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:37:02.8493825Z",
+          "freeKiB": 4537244,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 28616,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 41074688,
+              "commit": 51441664,
+              "workingSet": 132575232
+            },
+            {
+              "pid": 32628,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 38338560,
+              "commit": 159690752,
+              "workingSet": 96112640
+            },
+            {
+              "pid": 31024,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 6930432,
+              "commit": 14209024,
+              "workingSet": 36126720
+            },
+            {
+              "pid": 28068,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 3244032,
+              "commit": 7966720,
+              "workingSet": 19238912
+            },
+            {
+              "pid": 23084,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 25251840,
+              "commit": 33538048,
+              "workingSet": 73580544
+            },
+            {
+              "pid": 12168,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 10469376,
+              "commit": 19542016,
+              "workingSet": 40071168
+            },
+            {
+              "pid": 30256,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 21524480,
+              "commit": 34312192,
+              "workingSet": 73113600
+            },
+            {
+              "pid": 31040,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 24440832,
+              "commit": 36016128,
+              "workingSet": 76279808
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:04.2403388Z",
+          "freeKiB": 4531160,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 28616,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 41152512,
+              "commit": 51527680,
+              "workingSet": 132665344
+            },
+            {
+              "pid": 32628,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 38297600,
+              "commit": 159690752,
+              "workingSet": 96075776
+            },
+            {
+              "pid": 31024,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 6934528,
+              "commit": 14213120,
+              "workingSet": 36130816
+            },
+            {
+              "pid": 28068,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 3244032,
+              "commit": 7966720,
+              "workingSet": 19238912
+            },
+            {
+              "pid": 23084,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 25255936,
+              "commit": 33542144,
+              "workingSet": 73592832
+            },
+            {
+              "pid": 12168,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 10227712,
+              "commit": 19349504,
+              "workingSet": 39854080
+            },
+            {
+              "pid": 30256,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 21528576,
+              "commit": 34316288,
+              "workingSet": 73117696
+            },
+            {
+              "pid": 31040,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 24444928,
+              "commit": 36020224,
+              "workingSet": 76283904
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:05.5712940Z",
+          "freeKiB": 4533360,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 28616,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 41152512,
+              "commit": 51527680,
+              "workingSet": 132665344
+            },
+            {
+              "pid": 32628,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 37052416,
+              "commit": 159694848,
+              "workingSet": 94830592
+            },
+            {
+              "pid": 31024,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 6934528,
+              "commit": 14213120,
+              "workingSet": 36139008
+            },
+            {
+              "pid": 28068,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 3244032,
+              "commit": 7966720,
+              "workingSet": 19238912
+            },
+            {
+              "pid": 23084,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 25255936,
+              "commit": 33542144,
+              "workingSet": 73592832
+            },
+            {
+              "pid": 12168,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 10227712,
+              "commit": 19349504,
+              "workingSet": 39854080
+            },
+            {
+              "pid": 30256,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 21532672,
+              "commit": 34320384,
+              "workingSet": 73129984
+            },
+            {
+              "pid": 31040,
+              "parent": 28616,
+              "exe": "softably_flow.exe",
+              "resident": 24449024,
+              "commit": 36024320,
+              "workingSet": 76288000
+            }
+          ]
+        }
+      ],
+      "pid": 28616,
+      "before": [
+        4,
+        5
+      ],
+      "after": [
+        4,
+        5
+      ],
+      "sleeping": 3,
+      "wakeVerified": true,
+      "resident": 171085824,
+      "commit": 356638720
+    },
+    {
+      "name": "performance",
+      "round": 2,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:37:18.4003987Z",
+          "freeKiB": 4298548,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32132,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44326912,
+              "commit": 53633024,
+              "workingSet": 136716288
+            },
+            {
+              "pid": 31772,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 35819520,
+              "commit": 190558208,
+              "workingSet": 93298688
+            },
+            {
+              "pid": 12856,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 7106560,
+              "commit": 14385152,
+              "workingSet": 36593664
+            },
+            {
+              "pid": 18304,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 3657728,
+              "commit": 8544256,
+              "workingSet": 19812352
+            },
+            {
+              "pid": 13976,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 20848640,
+              "commit": 30035968,
+              "workingSet": 69402624
+            },
+            {
+              "pid": 30632,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 13582336,
+              "commit": 22757376,
+              "workingSet": 43581440
+            },
+            {
+              "pid": 9752,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 19976192,
+              "commit": 29663232,
+              "workingSet": 70746112
+            },
+            {
+              "pid": 21964,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 24109056,
+              "commit": 32690176,
+              "workingSet": 74907648
+            },
+            {
+              "pid": 20724,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 21479424,
+              "commit": 34209792,
+              "workingSet": 73170944
+            },
+            {
+              "pid": 7812,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 23973888,
+              "commit": 32583680,
+              "workingSet": 74784768
+            },
+            {
+              "pid": 25616,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 22241280,
+              "commit": 31076352,
+              "workingSet": 73945088
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:19.8174119Z",
+          "freeKiB": 4275728,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32132,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44826624,
+              "commit": 54140928,
+              "workingSet": 137273344
+            },
+            {
+              "pid": 31772,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 35823616,
+              "commit": 190562304,
+              "workingSet": 93310976
+            },
+            {
+              "pid": 12856,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 7110656,
+              "commit": 14389248,
+              "workingSet": 36597760
+            },
+            {
+              "pid": 18304,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 3657728,
+              "commit": 8544256,
+              "workingSet": 19812352
+            },
+            {
+              "pid": 13976,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 20848640,
+              "commit": 30035968,
+              "workingSet": 69410816
+            },
+            {
+              "pid": 30632,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22646784,
+              "workingSet": 43413504
+            },
+            {
+              "pid": 9752,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 19222528,
+              "commit": 28975104,
+              "workingSet": 70324224
+            },
+            {
+              "pid": 21964,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 24109056,
+              "commit": 32690176,
+              "workingSet": 74907648
+            },
+            {
+              "pid": 20724,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 21483520,
+              "commit": 34213888,
+              "workingSet": 73175040
+            },
+            {
+              "pid": 7812,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 23973888,
+              "commit": 32583680,
+              "workingSet": 74784768
+            },
+            {
+              "pid": 25616,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 22241280,
+              "commit": 31076352,
+              "workingSet": 73945088
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:21.1677581Z",
+          "freeKiB": 4214932,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32132,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44826624,
+              "commit": 54140928,
+              "workingSet": 137273344
+            },
+            {
+              "pid": 31772,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 35827712,
+              "commit": 190566400,
+              "workingSet": 93315072
+            },
+            {
+              "pid": 12856,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 7110656,
+              "commit": 14389248,
+              "workingSet": 36597760
+            },
+            {
+              "pid": 18304,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 3657728,
+              "commit": 8544256,
+              "workingSet": 19812352
+            },
+            {
+              "pid": 13976,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 20848640,
+              "commit": 30035968,
+              "workingSet": 69410816
+            },
+            {
+              "pid": 30632,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 13389824,
+              "commit": 22646784,
+              "workingSet": 43413504
+            },
+            {
+              "pid": 9752,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 19222528,
+              "commit": 28975104,
+              "workingSet": 70324224
+            },
+            {
+              "pid": 21964,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 22650880,
+              "commit": 31141888,
+              "workingSet": 73457664
+            },
+            {
+              "pid": 20724,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 19947520,
+              "commit": 32604160,
+              "workingSet": 71651328
+            },
+            {
+              "pid": 7812,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 22507520,
+              "commit": 31014912,
+              "workingSet": 73326592
+            },
+            {
+              "pid": 25616,
+              "parent": 32132,
+              "exe": "softably_flow.exe",
+              "resident": 22241280,
+              "commit": 31076352,
+              "workingSet": 73953280
+            }
+          ]
+        }
+      ],
+      "pid": 32132,
+      "before": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "after": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sleeping": 0,
+      "resident": 236687360,
+      "commit": 479858688
+    },
+    {
+      "name": "ultra_eco",
+      "round": 3,
+      "acks": {
+        "before": {
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:37:33.8345731Z",
+          "freeKiB": 4307056,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 27612,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 40079360,
+              "commit": 50176000,
+              "workingSet": 129900544
+            },
+            {
+              "pid": 24364,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 38006784,
+              "commit": 160387072,
+              "workingSet": 95789056
+            },
+            {
+              "pid": 4352,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 7004160,
+              "commit": 14282752,
+              "workingSet": 36478976
+            },
+            {
+              "pid": 2728,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 3239936,
+              "commit": 7962624,
+              "workingSet": 19255296
+            },
+            {
+              "pid": 27956,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 22491136,
+              "commit": 31772672,
+              "workingSet": 70844416
+            },
+            {
+              "pid": 31376,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 13324288,
+              "commit": 22433792,
+              "workingSet": 42893312
+            },
+            {
+              "pid": 24264,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 21217280,
+              "commit": 32722944,
+              "workingSet": 72744960
+            },
+            {
+              "pid": 31040,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 21516288,
+              "commit": 30289920,
+              "workingSet": 73105408
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:35.2636242Z",
+          "freeKiB": 4301220,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 27612,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 40144896,
+              "commit": 50249728,
+              "workingSet": 129978368
+            },
+            {
+              "pid": 24364,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 38006784,
+              "commit": 160387072,
+              "workingSet": 95793152
+            },
+            {
+              "pid": 4352,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 7004160,
+              "commit": 14282752,
+              "workingSet": 36483072
+            },
+            {
+              "pid": 2728,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 3239936,
+              "commit": 7962624,
+              "workingSet": 19255296
+            },
+            {
+              "pid": 27956,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 22491136,
+              "commit": 31772672,
+              "workingSet": 70856704
+            },
+            {
+              "pid": 31376,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 13099008,
+              "commit": 22245376,
+              "workingSet": 42688512
+            },
+            {
+              "pid": 24264,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 21221376,
+              "commit": 32727040,
+              "workingSet": 72749056
+            },
+            {
+              "pid": 31040,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 21516288,
+              "commit": 30289920,
+              "workingSet": 73105408
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:36.6223890Z",
+          "freeKiB": 4276304,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 27612,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 40144896,
+              "commit": 50249728,
+              "workingSet": 129978368
+            },
+            {
+              "pid": 24364,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 38010880,
+              "commit": 160391168,
+              "workingSet": 95797248
+            },
+            {
+              "pid": 4352,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 7004160,
+              "commit": 14282752,
+              "workingSet": 36491264
+            },
+            {
+              "pid": 2728,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 3239936,
+              "commit": 7962624,
+              "workingSet": 19255296
+            },
+            {
+              "pid": 27956,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 22491136,
+              "commit": 31772672,
+              "workingSet": 70856704
+            },
+            {
+              "pid": 31376,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 13099008,
+              "commit": 22245376,
+              "workingSet": 42688512
+            },
+            {
+              "pid": 24264,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 20082688,
+              "commit": 31637504,
+              "workingSet": 71618560
+            },
+            {
+              "pid": 31040,
+              "parent": 27612,
+              "exe": "softably_flow.exe",
+              "resident": 21516288,
+              "commit": 30289920,
+              "workingSet": 73105408
+            }
+          ]
+        }
+      ],
+      "pid": 27612,
+      "before": [
+        4,
+        5
+      ],
+      "after": [
+        4,
+        5
+      ],
+      "sleeping": 3,
+      "wakeVerified": true,
+      "resident": 166723584,
+      "commit": 349917184
+    },
+    {
+      "name": "performance",
+      "round": 3,
+      "acks": {
+        "before": {
+          "1": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "1": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:37:49.3865728Z",
+          "freeKiB": 4503468,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32276,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 43855872,
+              "commit": 53649408,
+              "workingSet": 134467584
+            },
+            {
+              "pid": 27764,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 38928384,
+              "commit": 194719744,
+              "workingSet": 96518144
+            },
+            {
+              "pid": 21392,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 7307264,
+              "commit": 14573568,
+              "workingSet": 36704256
+            },
+            {
+              "pid": 24444,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 3362816,
+              "commit": 8085504,
+              "workingSet": 19173376
+            },
+            {
+              "pid": 29236,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 24440832,
+              "commit": 32567296,
+              "workingSet": 72765440
+            },
+            {
+              "pid": 24412,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 10665984,
+              "commit": 19714048,
+              "workingSet": 40235008
+            },
+            {
+              "pid": 29720,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21352448,
+              "commit": 30003200,
+              "workingSet": 72015872
+            },
+            {
+              "pid": 30740,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21184512,
+              "commit": 29712384,
+              "workingSet": 71913472
+            },
+            {
+              "pid": 15428,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21266432,
+              "commit": 30916608,
+              "workingSet": 71950336
+            },
+            {
+              "pid": 32520,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21364736,
+              "commit": 29958144,
+              "workingSet": 72093696
+            },
+            {
+              "pid": 27044,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21573632,
+              "commit": 30265344,
+              "workingSet": 73121792
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:50.8520530Z",
+          "freeKiB": 4414928,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32276,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 43966464,
+              "commit": 53768192,
+              "workingSet": 134615040
+            },
+            {
+              "pid": 27764,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 38555648,
+              "commit": 194719744,
+              "workingSet": 96149504
+            },
+            {
+              "pid": 21392,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 7311360,
+              "commit": 14577664,
+              "workingSet": 36708352
+            },
+            {
+              "pid": 24444,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 3362816,
+              "commit": 8085504,
+              "workingSet": 19173376
+            },
+            {
+              "pid": 29236,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 24440832,
+              "commit": 32567296,
+              "workingSet": 72773632
+            },
+            {
+              "pid": 24412,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 10391552,
+              "commit": 19517440,
+              "workingSet": 39981056
+            },
+            {
+              "pid": 29720,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21352448,
+              "commit": 30003200,
+              "workingSet": 72024064
+            },
+            {
+              "pid": 30740,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21184512,
+              "commit": 29712384,
+              "workingSet": 71913472
+            },
+            {
+              "pid": 15428,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21266432,
+              "commit": 30916608,
+              "workingSet": 71950336
+            },
+            {
+              "pid": 32520,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21364736,
+              "commit": 29958144,
+              "workingSet": 72093696
+            },
+            {
+              "pid": 27044,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21573632,
+              "commit": 30265344,
+              "workingSet": 73121792
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:37:52.2286434Z",
+          "freeKiB": 4525608,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 32276,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 43966464,
+              "commit": 53768192,
+              "workingSet": 134615040
+            },
+            {
+              "pid": 27764,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 37359616,
+              "commit": 194453504,
+              "workingSet": 94953472
+            },
+            {
+              "pid": 21392,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 7311360,
+              "commit": 14577664,
+              "workingSet": 36708352
+            },
+            {
+              "pid": 24444,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 3362816,
+              "commit": 8085504,
+              "workingSet": 19173376
+            },
+            {
+              "pid": 29236,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 24440832,
+              "commit": 32567296,
+              "workingSet": 72773632
+            },
+            {
+              "pid": 24412,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 10391552,
+              "commit": 19517440,
+              "workingSet": 39981056
+            },
+            {
+              "pid": 29720,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 19836928,
+              "commit": 28426240,
+              "workingSet": 70508544
+            },
+            {
+              "pid": 30740,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 19673088,
+              "commit": 28135424,
+              "workingSet": 70410240
+            },
+            {
+              "pid": 15428,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 19787776,
+              "commit": 29388800,
+              "workingSet": 70479872
+            },
+            {
+              "pid": 32520,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 19841024,
+              "commit": 28360704,
+              "workingSet": 70578176
+            },
+            {
+              "pid": 27044,
+              "parent": 32276,
+              "exe": "softably_flow.exe",
+              "resident": 21573632,
+              "commit": 30265344,
+              "workingSet": 73134080
+            }
+          ]
+        }
+      ],
+      "pid": 32276,
+      "before": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "after": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sleeping": 0,
+      "resident": 234770432,
+      "commit": 474091520
+    },
+    {
+      "name": "eco",
+      "round": 3,
+      "acks": {
+        "before": {
+          "2": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "before",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        },
+        "after": {
+          "2": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "3": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "4": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "hidden"
+          },
+          "5": {
+            "phase": "after",
+            "cards": "160",
+            "canvases": "16",
+            "width": "1264",
+            "height": "721",
+            "visibility": "visible"
+          }
+        }
+      },
+      "samples": [
+        {
+          "utc": "2026-12-24T14:38:05.2707395Z",
+          "freeKiB": 4343016,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 30908,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 44171264,
+              "commit": 53878784,
+              "workingSet": 136384512
+            },
+            {
+              "pid": 4332,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 35508224,
+              "commit": 181526528,
+              "workingSet": 93384704
+            },
+            {
+              "pid": 32204,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 7061504,
+              "commit": 14393344,
+              "workingSet": 36282368
+            },
+            {
+              "pid": 5164,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 3325952,
+              "commit": 8040448,
+              "workingSet": 19357696
+            },
+            {
+              "pid": 31760,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21344256,
+              "commit": 29548544,
+              "workingSet": 69484544
+            },
+            {
+              "pid": 2584,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 13377536,
+              "commit": 22413312,
+              "workingSet": 42983424
+            },
+            {
+              "pid": 19232,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21221376,
+              "commit": 30863360,
+              "workingSet": 72028160
+            },
+            {
+              "pid": 31644,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21467136,
+              "commit": 31080448,
+              "workingSet": 72273920
+            },
+            {
+              "pid": 31668,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21475328,
+              "commit": 32096256,
+              "workingSet": 73011200
+            },
+            {
+              "pid": 5704,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21303296,
+              "commit": 29978624,
+              "workingSet": 72486912
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:38:06.7419041Z",
+          "freeKiB": 4325856,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 30908,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 42303488,
+              "commit": 51998720,
+              "workingSet": 134610944
+            },
+            {
+              "pid": 4332,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 35532800,
+              "commit": 181657600,
+              "workingSet": 93421568
+            },
+            {
+              "pid": 32204,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 7065600,
+              "commit": 14397440,
+              "workingSet": 36286464
+            },
+            {
+              "pid": 5164,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 3325952,
+              "commit": 8040448,
+              "workingSet": 19357696
+            },
+            {
+              "pid": 31760,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21344256,
+              "commit": 29548544,
+              "workingSet": 69484544
+            },
+            {
+              "pid": 2584,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 13131776,
+              "commit": 22237184,
+              "workingSet": 42762240
+            },
+            {
+              "pid": 19232,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21221376,
+              "commit": 30863360,
+              "workingSet": 72028160
+            },
+            {
+              "pid": 31644,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21467136,
+              "commit": 31080448,
+              "workingSet": 72273920
+            },
+            {
+              "pid": 31668,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21479424,
+              "commit": 32100352,
+              "workingSet": 73015296
+            },
+            {
+              "pid": 5704,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21729280,
+              "commit": 30527488,
+              "workingSet": 73359360
+            }
+          ]
+        },
+        {
+          "utc": "2026-12-24T14:38:08.1135009Z",
+          "freeKiB": 4270904,
+          "unmatched": [],
+          "processes": [
+            {
+              "pid": 30908,
+              "parent": 8808,
+              "exe": "softably_flow.exe",
+              "resident": 42418176,
+              "commit": 52113408,
+              "workingSet": 134725632
+            },
+            {
+              "pid": 4332,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 34287616,
+              "commit": 181657600,
+              "workingSet": 92192768
+            },
+            {
+              "pid": 32204,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 7069696,
+              "commit": 14401536,
+              "workingSet": 36290560
+            },
+            {
+              "pid": 5164,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 3325952,
+              "commit": 8040448,
+              "workingSet": 19357696
+            },
+            {
+              "pid": 31760,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21344256,
+              "commit": 29548544,
+              "workingSet": 69484544
+            },
+            {
+              "pid": 2584,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 13131776,
+              "commit": 22237184,
+              "workingSet": 42762240
+            },
+            {
+              "pid": 19232,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 19759104,
+              "commit": 29302784,
+              "workingSet": 70578176
+            },
+            {
+              "pid": 31644,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 19906560,
+              "commit": 29478912,
+              "workingSet": 70721536
+            },
+            {
+              "pid": 31668,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 19992576,
+              "commit": 30507008,
+              "workingSet": 71536640
+            },
+            {
+              "pid": 5704,
+              "parent": 30908,
+              "exe": "softably_flow.exe",
+              "resident": 21733376,
+              "commit": 30531584,
+              "workingSet": 73375744
+            }
+          ]
+        }
+      ],
+      "pid": 30908,
+      "before": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "after": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "sleeping": 1,
+      "wakeVerified": true,
+      "resident": 208601088,
+      "commit": 432451584
+    }
+  ],
+  "version": "158.0.7+g8900448+chromium-158.0.8127.108",
+  "fixtureSHA256": "6a46f997826b9c7d3df7d1f69b3021e7931181bd3f2f37df7ef370e4e99dc2af",
+  "end": "2026-12-24T14:38:10.893Z"
+}
